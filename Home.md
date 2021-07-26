@@ -1,4 +1,4 @@
 # TaraTech Wiki
 
-* Chemical Reproducer
+* [Chemical Reproducer](https://github.com/TaraTechDevelopment/TaraTech/wiki/Chemical-Reproducer)
 * Chemical Combiner
